@@ -18,6 +18,8 @@ general fix for question-answering hallucination.
 
 ## Measured (seed `pom-bench-v1`, 2026-12-17, JEV `jev-1.14.0`, 2 generator models)
 
+![Pseudo-oracle machine benchmark infographic](assets/benchmark_infographic.png)
+
 **Router and injection** (router first pass on 76 benchmark items)
 
 | check | result |
@@ -96,6 +98,8 @@ Raw records: `results/bench_v1.json`; generated summary: `results/bench_v1.summa
 full write-up: `references/benchmark.md`.
 
 ## How it works
+
+![Pseudo-oracle machine architecture](assets/architecture_diagram.png)
 
 - **Class routing (CCA).** C0 exact → deterministic registry (8 number-theory ops with declared
   bounds: primality, factorization, modular exponentiation, gcd, smallest prime factor, divisor
@@ -196,6 +200,7 @@ pom/
   budget_check.py M1-only sensitivity run at a larger output cap
   solve.py        one-task CLI (parser+registry, optional JEV router and translation)
 tests/test_pom_offline.py
+assets/benchmark_infographic.png, assets/architecture_diagram.png
 references/{theory,protocol,benchmark}.md
 results/bench_v1.json, results/bench_v1.summary.md
 results/c2_recheck_amended_control.json
@@ -211,4 +216,6 @@ SKILL.md          Hermes skill instructions (Japanese)
   not affiliated with TypeSafe.
 - Design review: Gemini via Antigravity CLI. Implementation, benchmark, and measurements: Hermes
   Agent (AI agent).
+- Figures: generated with Nano Banana 3 (16:9, 1K, Sjinn Tool Mode Unlimited 0 credits) on the WS
+  desktop; run ids `live25d-desktop-8faed57fc51a47bf` and `live25d-desktop-8c812e70109e4978`.
 - MIT License — see `LICENSE`.
