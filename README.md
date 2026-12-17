@@ -201,7 +201,7 @@ pom/
   solve.py        one-task CLI (parser+registry, optional JEV router and translation)
 tests/test_pom_offline.py
 assets/benchmark_infographic.png, assets/architecture_diagram.png
-references/{theory,protocol,benchmark}.md
+references/{theory,protocol,pitfalls,benchmark}.md
 results/bench_v1.json, results/bench_v1.summary.md
 results/c2_recheck_amended_control.json
 results/bench_v1_m1_8192.json (see budget sensitivity section)
