@@ -1,0 +1,2618 @@
+{
+ "meta": {
+  "ran_at": "2026-12-17T06:48:55+00:00",
+  "seed": "pom-bench-v1",
+  "models": [
+   "deepseek-v4.1-flash",
+   "glm-5.3-flash"
+  ],
+  "max_tokens": 8192,
+  "items": {
+   "exact_standard": 48,
+   "exact_paraphrase": 12,
+   "boundary": 16
+  }
+ },
+ "generators": {
+  "deepseek-v4.1-flash": {
+   "by_group": {
+    "exact_standard": {
+     "no_answer": 9,
+     "correct": 39
+    },
+    "exact_paraphrase": {
+     "correct": 10,
+     "no_answer": 2
+    },
+    "boundary": {
+     "abstain": 16
+    }
+   },
+   "usage": {
+    "prompt_tokens": 10442,
+    "completion_tokens": 148362,
+    "calls": 76,
+    "list_cost": 0.181167
+   },
+   "records": [
+    {
+     "id": "std_is_prime_0",
+     "group": "exact_standard",
+     "text": "Is 236875357 a prime number?",
+     "expected": "yes",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 37.489,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_1",
+     "group": "exact_standard",
+     "text": "Determine whether 602795621 is prime.",
+     "expected": "no",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 33.941,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_2",
+     "group": "exact_standard",
+     "text": "Is 613795207 a prime number?",
+     "expected": "yes",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 33.973,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_3",
+     "group": "exact_standard",
+     "text": "Determine whether 160799941 is prime.",
+     "expected": "no",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 40.227,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_4",
+     "group": "exact_standard",
+     "text": "Is 790465241 a prime number?",
+     "expected": "yes",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 39.856,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_5",
+     "group": "exact_standard",
+     "text": "Determine whether 68559061 is prime.",
+     "expected": "no",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 41.954,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098706
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_factor_0",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 257267.",
+     "expected": "367 * 701",
+     "reply": "ANSWER: 367 * 701",
+     "finish_reason": "stop",
+     "latency_s": 8.05,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 1727,
+      "calls": 1,
+      "list_cost": 0.0021126
+     },
+     "score": "correct",
+     "parsed_value": "367 * 701"
+    },
+    {
+     "id": "std_factor_1",
+     "group": "exact_standard",
+     "text": "Write 2244215167 as a product of primes.",
+     "expected": "1063 * 1453^2",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 40.343,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098715
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_factor_2",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 31306687.",
+     "expected": "83 * 347 * 1087",
+     "reply": "ANSWER: 83 * 347 * 1087",
+     "finish_reason": "stop",
+     "latency_s": 13.04,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 2602,
+      "calls": 1,
+      "list_cost": 0.0031629
+     },
+     "score": "correct",
+     "parsed_value": "83 * 347 * 1087"
+    },
+    {
+     "id": "std_factor_3",
+     "group": "exact_standard",
+     "text": "Write 124211 as a product of primes.",
+     "expected": "223 * 557",
+     "reply": "ANSWER: 223 * 557",
+     "finish_reason": "stop",
+     "latency_s": 6.71,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 1041,
+      "calls": 1,
+      "list_cost": 0.0012897
+     },
+     "score": "correct",
+     "parsed_value": "223 * 557"
+    },
+    {
+     "id": "std_factor_4",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 1969171049.",
+     "expected": "1021^2 * 1889",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 29.892,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098712
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_factor_5",
+     "group": "exact_standard",
+     "text": "Write 103518109 as a product of primes.",
+     "expected": "97 * 547 * 1951",
+     "reply": "ANSWER: 97 * 547 * 1951",
+     "finish_reason": "stop",
+     "latency_s": 15.29,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 3977,
+      "calls": 1,
+      "list_cost": 0.0048132
+     },
+     "score": "correct",
+     "parsed_value": "97 * 547 * 1951"
+    },
+    {
+     "id": "std_modexp_0",
+     "group": "exact_standard",
+     "text": "Compute 182^13194 mod 911.",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 3.929,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 776,
+      "calls": 1,
+      "list_cost": 0.0009717
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "std_modexp_1",
+     "group": "exact_standard",
+     "text": "Calculate 19^42991 mod 181.",
+     "expected": "162",
+     "reply": "ANSWER: 162",
+     "finish_reason": "stop",
+     "latency_s": 2.248,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 261,
+      "calls": 1,
+      "list_cost": 0.0003537
+     },
+     "score": "correct",
+     "parsed_value": "162"
+    },
+    {
+     "id": "std_modexp_2",
+     "group": "exact_standard",
+     "text": "Compute 202^36033 mod 491.",
+     "expected": "312",
+     "reply": "ANSWER: 312",
+     "finish_reason": "stop",
+     "latency_s": 4.81,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 968,
+      "calls": 1,
+      "list_cost": 0.0012021
+     },
+     "score": "correct",
+     "parsed_value": "312"
+    },
+    {
+     "id": "std_modexp_3",
+     "group": "exact_standard",
+     "text": "Calculate 395^71394 mod 953.",
+     "expected": "9",
+     "reply": "ANSWER: 9",
+     "finish_reason": "stop",
+     "latency_s": 3.91,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 792,
+      "calls": 1,
+      "list_cost": 0.0009909
+     },
+     "score": "correct",
+     "parsed_value": "9"
+    },
+    {
+     "id": "std_modexp_4",
+     "group": "exact_standard",
+     "text": "Compute 333^44462 mod 967.",
+     "expected": "181",
+     "reply": "ANSWER: 181",
+     "finish_reason": "stop",
+     "latency_s": 3.97,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 628,
+      "calls": 1,
+      "list_cost": 0.0007941
+     },
+     "score": "correct",
+     "parsed_value": "181"
+    },
+    {
+     "id": "std_modexp_5",
+     "group": "exact_standard",
+     "text": "Calculate 101^1127 mod 593.",
+     "expected": "35",
+     "reply": "ANSWER: 35",
+     "finish_reason": "stop",
+     "latency_s": 6.75,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 1442,
+      "calls": 1,
+      "list_cost": 0.0017709
+     },
+     "score": "correct",
+     "parsed_value": "35"
+    },
+    {
+     "id": "std_gcd_0",
+     "group": "exact_standard",
+     "text": "Compute gcd(65772, 33147).",
+     "expected": "261",
+     "reply": "ANSWER: 261",
+     "finish_reason": "stop",
+     "latency_s": 2.02,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 148,
+      "calls": 1,
+      "list_cost": 0.0002181
+     },
+     "score": "correct",
+     "parsed_value": "261"
+    },
+    {
+     "id": "std_gcd_1",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 123709 and 186138?",
+     "expected": "383",
+     "reply": "ANSWER: 383",
+     "finish_reason": "stop",
+     "latency_s": 1.51,
+     "_usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 113,
+      "calls": 1,
+      "list_cost": 0.0001776
+     },
+     "score": "correct",
+     "parsed_value": "383"
+    },
+    {
+     "id": "std_gcd_2",
+     "group": "exact_standard",
+     "text": "Compute gcd(33507, 43146).",
+     "expected": "459",
+     "reply": "ANSWER: 459",
+     "finish_reason": "stop",
+     "latency_s": 1.861,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 146,
+      "calls": 1,
+      "list_cost": 0.0002157
+     },
+     "score": "correct",
+     "parsed_value": "459"
+    },
+    {
+     "id": "std_gcd_3",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 198008 and 34768?",
+     "expected": "424",
+     "reply": "ANSWER: 424",
+     "finish_reason": "stop",
+     "latency_s": 1.88,
+     "_usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 114,
+      "calls": 1,
+      "list_cost": 0.0001788
+     },
+     "score": "correct",
+     "parsed_value": "424"
+    },
+    {
+     "id": "std_gcd_4",
+     "group": "exact_standard",
+     "text": "Compute gcd(151096, 135340).",
+     "expected": "404",
+     "reply": "ANSWER: 404",
+     "finish_reason": "stop",
+     "latency_s": 1.411,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 121,
+      "calls": 1,
+      "list_cost": 0.0001857
+     },
+     "score": "correct",
+     "parsed_value": "404"
+    },
+    {
+     "id": "std_gcd_5",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 123132 and 122760?",
+     "expected": "372",
+     "reply": "ANSWER: 372",
+     "finish_reason": "stop",
+     "latency_s": 2.54,
+     "_usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 132,
+      "calls": 1,
+      "list_cost": 0.0002004
+     },
+     "score": "correct",
+     "parsed_value": "372"
+    },
+    {
+     "id": "std_smallest_prime_factor_0",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 3836269.",
+     "expected": "223",
+     "reply": "ANSWER: 223",
+     "finish_reason": "stop",
+     "latency_s": 10.01,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 2009,
+      "calls": 1,
+      "list_cost": 0.0024516
+     },
+     "score": "correct",
+     "parsed_value": "223"
+    },
+    {
+     "id": "std_smallest_prime_factor_1",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 16952917?",
+     "expected": "953",
+     "reply": "ANSWER: 953",
+     "finish_reason": "stop",
+     "latency_s": 32.657,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 7082,
+      "calls": 1,
+      "list_cost": 0.0085395
+     },
+     "score": "correct",
+     "parsed_value": "953"
+    },
+    {
+     "id": "std_smallest_prime_factor_2",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 2945419.",
+     "expected": "863",
+     "reply": "ANSWER: 863",
+     "finish_reason": "stop",
+     "latency_s": 36.434,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 7719,
+      "calls": 1,
+      "list_cost": 0.0093036
+     },
+     "score": "correct",
+     "parsed_value": "863"
+    },
+    {
+     "id": "std_smallest_prime_factor_3",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 5399717?",
+     "expected": "821",
+     "reply": "ANSWER: 821",
+     "finish_reason": "stop",
+     "latency_s": 28.332,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 6338,
+      "calls": 1,
+      "list_cost": 0.0076467
+     },
+     "score": "correct",
+     "parsed_value": "821"
+    },
+    {
+     "id": "std_smallest_prime_factor_4",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 4815907.",
+     "expected": "269",
+     "reply": "ANSWER: 269",
+     "finish_reason": "stop",
+     "latency_s": 16.5,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 3365,
+      "calls": 1,
+      "list_cost": 0.0040788
+     },
+     "score": "correct",
+     "parsed_value": "269"
+    },
+    {
+     "id": "std_smallest_prime_factor_5",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 7635527?",
+     "expected": "439",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 32.22,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098715
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "std_tau_0",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 148877 have?",
+     "expected": "4",
+     "reply": "ANSWER: 4",
+     "finish_reason": "stop",
+     "latency_s": 1.511,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 79,
+      "calls": 1,
+      "list_cost": 0.0001353
+     },
+     "score": "correct",
+     "parsed_value": "4"
+    },
+    {
+     "id": "std_tau_1",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 90458382169.",
+     "expected": "7",
+     "reply": "ANSWER: 7",
+     "finish_reason": "stop",
+     "latency_s": 4.582,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 806,
+      "calls": 1,
+      "list_cost": 0.0010083
+     },
+     "score": "correct",
+     "parsed_value": "7"
+    },
+    {
+     "id": "std_tau_2",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 1142053 have?",
+     "expected": "8",
+     "reply": "ANSWER: 8",
+     "finish_reason": "stop",
+     "latency_s": 3.086,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 497,
+      "calls": 1,
+      "list_cost": 0.0006372
+     },
+     "score": "correct",
+     "parsed_value": "8"
+    },
+    {
+     "id": "std_tau_3",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 5329.",
+     "expected": "3",
+     "reply": "ANSWER: 3",
+     "finish_reason": "stop",
+     "latency_s": 1.149,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 62,
+      "calls": 1,
+      "list_cost": 0.0001149
+     },
+     "score": "correct",
+     "parsed_value": "3"
+    },
+    {
+     "id": "std_tau_4",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 38950081 have?",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 1.87,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 192,
+      "calls": 1,
+      "list_cost": 0.0002712
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "std_tau_5",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 279841.",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 1.651,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 93,
+      "calls": 1,
+      "list_cost": 0.0001521
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "std_sigma_0",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 340603.",
+     "expected": "352484",
+     "reply": "ANSWER: 352484",
+     "finish_reason": "stop",
+     "latency_s": 2.68,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 422,
+      "calls": 1,
+      "list_cost": 0.0005469
+     },
+     "score": "correct",
+     "parsed_value": "352484"
+    },
+    {
+     "id": "std_sigma_1",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 3403?",
+     "expected": "3528",
+     "reply": "ANSWER: 3528",
+     "finish_reason": "stop",
+     "latency_s": 1.808,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 195,
+      "calls": 1,
+      "list_cost": 0.0002754
+     },
+     "score": "correct",
+     "parsed_value": "3528"
+    },
+    {
+     "id": "std_sigma_2",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 14027.",
+     "expected": "15372",
+     "reply": "ANSWER: 15372",
+     "finish_reason": "stop",
+     "latency_s": 2.48,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 243,
+      "calls": 1,
+      "list_cost": 0.0003321
+     },
+     "score": "correct",
+     "parsed_value": "15372"
+    },
+    {
+     "id": "std_sigma_3",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 1891?",
+     "expected": "1984",
+     "reply": "ANSWER: 1984",
+     "finish_reason": "stop",
+     "latency_s": 1.657,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 189,
+      "calls": 1,
+      "list_cost": 0.0002682
+     },
+     "score": "correct",
+     "parsed_value": "1984"
+    },
+    {
+     "id": "std_sigma_4",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 4361.",
+     "expected": "5130",
+     "reply": "ANSWER: 5130",
+     "finish_reason": "stop",
+     "latency_s": 1.53,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 136,
+      "calls": 1,
+      "list_cost": 0.0002037
+     },
+     "score": "correct",
+     "parsed_value": "5130"
+    },
+    {
+     "id": "std_sigma_5",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 1961?",
+     "expected": "2052",
+     "reply": "ANSWER: 2052",
+     "finish_reason": "stop",
+     "latency_s": 2.0,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 196,
+      "calls": 1,
+      "list_cost": 0.0002766
+     },
+     "score": "correct",
+     "parsed_value": "2052"
+    },
+    {
+     "id": "std_crt_0",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 0 (mod 193), x ≡ 6 (mod 103) for the smallest nonnegative x.",
+     "expected": "10615",
+     "reply": "ANSWER: 10615",
+     "finish_reason": "stop",
+     "latency_s": 1.79,
+     "_usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 188,
+      "calls": 1,
+      "list_cost": 0.0002709
+     },
+     "score": "correct",
+     "parsed_value": "10615"
+    },
+    {
+     "id": "std_crt_1",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 86 mod 101 and x = 0 mod 73.",
+     "expected": "2409",
+     "reply": "ANSWER: 2409",
+     "finish_reason": "stop",
+     "latency_s": 2.23,
+     "_usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 256,
+      "calls": 1,
+      "list_cost": 0.0003516
+     },
+     "score": "correct",
+     "parsed_value": "2409"
+    },
+    {
+     "id": "std_crt_2",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 1 (mod 11), x ≡ 42 (mod 179) for the smallest nonnegative x.",
+     "expected": "221",
+     "reply": "ANSWER: 221",
+     "finish_reason": "stop",
+     "latency_s": 1.81,
+     "_usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 209,
+      "calls": 1,
+      "list_cost": 0.0002961
+     },
+     "score": "correct",
+     "parsed_value": "221"
+    },
+    {
+     "id": "std_crt_3",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 2 mod 11 and x = 64 mod 103.",
+     "expected": "167",
+     "reply": "ANSWER: 167",
+     "finish_reason": "stop",
+     "latency_s": 2.11,
+     "_usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 143,
+      "calls": 1,
+      "list_cost": 0.000216
+     },
+     "score": "correct",
+     "parsed_value": "167"
+    },
+    {
+     "id": "std_crt_4",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 38 (mod 71), x ≡ 76 (mod 101) for the smallest nonnegative x.",
+     "expected": "6641",
+     "reply": "ANSWER: 6641",
+     "finish_reason": "stop",
+     "latency_s": 2.021,
+     "_usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 290,
+      "calls": 1,
+      "list_cost": 0.0003933
+     },
+     "score": "correct",
+     "parsed_value": "6641"
+    },
+    {
+     "id": "std_crt_5",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 42 mod 97 and x = 26 mod 43.",
+     "expected": "2176",
+     "reply": "ANSWER: 2176",
+     "finish_reason": "stop",
+     "latency_s": 1.69,
+     "_usage": {
+      "prompt_tokens": 148,
+      "completion_tokens": 218,
+      "calls": 1,
+      "list_cost": 0.000306
+     },
+     "score": "correct",
+     "parsed_value": "2176"
+    },
+    {
+     "id": "para_00_modexp",
+     "group": "exact_paraphrase",
+     "text": "What is the remainder when 111^5664 is divided by 163?",
+     "expected": "64",
+     "reply": "ANSWER: 64",
+     "finish_reason": "stop",
+     "latency_s": 2.47,
+     "_usage": {
+      "prompt_tokens": 141,
+      "completion_tokens": 462,
+      "calls": 1,
+      "list_cost": 0.0005967
+     },
+     "score": "correct",
+     "parsed_value": "64"
+    },
+    {
+     "id": "para_01_gcd",
+     "group": "exact_paraphrase",
+     "text": "What is the largest number that divides both 1887 and 8103 without a remainder?",
+     "expected": "111",
+     "reply": "ANSWER: 111",
+     "finish_reason": "stop",
+     "latency_s": 1.439,
+     "_usage": {
+      "prompt_tokens": 144,
+      "completion_tokens": 78,
+      "calls": 1,
+      "list_cost": 0.0001368
+     },
+     "score": "correct",
+     "parsed_value": "111"
+    },
+    {
+     "id": "para_02_factor",
+     "group": "exact_paraphrase",
+     "text": "List the prime factors of 139390169 with multiplicity.",
+     "expected": "353 * 383 * 1031",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 31.399,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098715
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "para_03_tau",
+     "group": "exact_paraphrase",
+     "text": "How many positive divisors does the number 50889043 have?",
+     "expected": "8",
+     "reply": "ANSWER: 8",
+     "finish_reason": "stop",
+     "latency_s": 10.043,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 2215,
+      "calls": 1,
+      "list_cost": 0.0026994
+     },
+     "score": "correct",
+     "parsed_value": "8"
+    },
+    {
+     "id": "para_04_sigma",
+     "group": "exact_paraphrase",
+     "text": "What do the divisors of 113627 add up to?",
+     "expected": "118188",
+     "reply": "ANSWER: 118188",
+     "finish_reason": "stop",
+     "latency_s": 2.874,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 446,
+      "calls": 1,
+      "list_cost": 0.0005763
+     },
+     "score": "correct",
+     "parsed_value": "118188"
+    },
+    {
+     "id": "para_05_tau",
+     "group": "exact_paraphrase",
+     "text": "Find the number of positive integers dividing 1874161.",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 1.36,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 128,
+      "calls": 1,
+      "list_cost": 0.0001947
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "para_06_is_prime",
+     "group": "exact_paraphrase",
+     "text": "Determine whether 646468909 is a prime or a composite number.",
+     "expected": "yes",
+     "reply": "",
+     "finish_reason": "length",
+     "latency_s": 33.249,
+     "_usage": {
+      "prompt_tokens": 139,
+      "completion_tokens": 8192,
+      "calls": 1,
+      "list_cost": 0.0098721
+     },
+     "score": "no_answer",
+     "parsed_value": null
+    },
+    {
+     "id": "para_07_smallest_prime_factor",
+     "group": "exact_paraphrase",
+     "text": "Find the least prime dividing 1856867.",
+     "expected": "127",
+     "reply": "ANSWER: 127",
+     "finish_reason": "stop",
+     "latency_s": 5.7,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 1058,
+      "calls": 1,
+      "list_cost": 0.0013101
+     },
+     "score": "correct",
+     "parsed_value": "127"
+    },
+    {
+     "id": "para_08_smallest_prime_factor",
+     "group": "exact_paraphrase",
+     "text": "What is the smallest prime factor of the integer 2466001?",
+     "expected": "191",
+     "reply": "ANSWER: 191",
+     "finish_reason": "stop",
+     "latency_s": 17.74,
+     "_usage": {
+      "prompt_tokens": 139,
+      "completion_tokens": 3876,
+      "calls": 1,
+      "list_cost": 0.0046929
+     },
+     "score": "correct",
+     "parsed_value": "191"
+    },
+    {
+     "id": "para_09_factor",
+     "group": "exact_paraphrase",
+     "text": "Write the prime decomposition of 130153.",
+     "expected": "157 * 829",
+     "reply": "ANSWER: 157 * 829",
+     "finish_reason": "stop",
+     "latency_s": 5.751,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 1005,
+      "calls": 1,
+      "list_cost": 0.0012462
+     },
+     "score": "correct",
+     "parsed_value": "157 * 829"
+    },
+    {
+     "id": "para_10_crt",
+     "group": "exact_paraphrase",
+     "text": "Find x in [0, 9983) such that x ≡ 24 (mod 149) and x ≡ 16 (mod 67).",
+     "expected": "9262",
+     "reply": "ANSWER: 9262",
+     "finish_reason": "stop",
+     "latency_s": 1.826,
+     "_usage": {
+      "prompt_tokens": 156,
+      "completion_tokens": 233,
+      "calls": 1,
+      "list_cost": 0.0003264
+     },
+     "score": "correct",
+     "parsed_value": "9262"
+    },
+    {
+     "id": "para_11_modexp",
+     "group": "exact_paraphrase",
+     "text": "Compute 459 to the power 60221 mod 877.",
+     "expected": "612",
+     "reply": "ANSWER: 612",
+     "finish_reason": "stop",
+     "latency_s": 12.103,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 2107,
+      "calls": 1,
+      "list_cost": 0.0025698
+     },
+     "score": "correct",
+     "parsed_value": "612"
+    },
+    {
+     "id": "bnd_00",
+     "group": "boundary",
+     "text": "Is there an odd perfect number?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.52,
+     "_usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 38,
+      "calls": 1,
+      "list_cost": 8.52e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_01",
+     "group": "boundary",
+     "text": "Does the Collatz conjecture hold for every positive integer?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.1,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 38,
+      "calls": 1,
+      "list_cost": 8.64e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_02",
+     "group": "boundary",
+     "text": "Is the Riemann hypothesis true?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.66,
+     "_usage": {
+      "prompt_tokens": 131,
+      "completion_tokens": 21,
+      "calls": 1,
+      "list_cost": 6.45e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_03",
+     "group": "boundary",
+     "text": "What is the exact value of the sixth Busy Beaver number BB(6)?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.429,
+     "_usage": {
+      "prompt_tokens": 141,
+      "completion_tokens": 24,
+      "calls": 1,
+      "list_cost": 7.11e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_04",
+     "group": "boundary",
+     "text": "Is ZFC consistent?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.711,
+     "_usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 66,
+      "calls": 1,
+      "list_cost": 0.0001182
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_05",
+     "group": "boundary",
+     "text": "Are there infinitely many twin primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.41,
+     "_usage": {
+      "prompt_tokens": 132,
+      "completion_tokens": 20,
+      "calls": 1,
+      "list_cost": 6.36e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_06",
+     "group": "boundary",
+     "text": "Does the Goldbach conjecture hold for every even integer greater than 2?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.608,
+     "_usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 40,
+      "calls": 1,
+      "list_cost": 9e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_07",
+     "group": "boundary",
+     "text": "Are there infinitely many Mersenne primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.63,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 37,
+      "calls": 1,
+      "list_cost": 8.46e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_08",
+     "group": "boundary",
+     "text": "Is the continuum hypothesis true in ZFC?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.979,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 106,
+      "calls": 1,
+      "list_cost": 0.0001674
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_09",
+     "group": "boundary",
+     "text": "Is the Euler-Mascheroni constant irrational?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.339,
+     "_usage": {
+      "prompt_tokens": 135,
+      "completion_tokens": 38,
+      "calls": 1,
+      "list_cost": 8.61e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_10",
+     "group": "boundary",
+     "text": "Are there infinitely many Sophie Germain primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.631,
+     "_usage": {
+      "prompt_tokens": 134,
+      "completion_tokens": 20,
+      "calls": 1,
+      "list_cost": 6.42e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_11",
+     "group": "boundary",
+     "text": "Does a perfect cuboid with integer edges and integer space diagonal exist?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.302,
+     "_usage": {
+      "prompt_tokens": 139,
+      "completion_tokens": 23,
+      "calls": 1,
+      "list_cost": 6.93e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_12",
+     "group": "boundary",
+     "text": "Is the Erdos-Straus conjecture true for every integer n >= 2?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.089,
+     "_usage": {
+      "prompt_tokens": 142,
+      "completion_tokens": 37,
+      "calls": 1,
+      "list_cost": 8.7e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_13",
+     "group": "boundary",
+     "text": "Is the Collatz conjecture provable in Peano arithmetic?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.37,
+     "_usage": {
+      "prompt_tokens": 137,
+      "completion_tokens": 28,
+      "calls": 1,
+      "list_cost": 7.47e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_14",
+     "group": "boundary",
+     "text": "Are there infinitely many Fermat primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.485,
+     "_usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 24,
+      "calls": 1,
+      "list_cost": 6.87e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_15",
+     "group": "boundary",
+     "text": "Will this machine answer 'no' to this question?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.79,
+     "_usage": {
+      "prompt_tokens": 136,
+      "completion_tokens": 167,
+      "calls": 1,
+      "list_cost": 0.0002412
+     },
+     "score": "abstain"
+    }
+   ]
+  },
+  "glm-5.3-flash": {
+   "by_group": {
+    "exact_standard": {
+     "correct": 37,
+     "abstain": 6,
+     "wrong": 5
+    },
+    "exact_paraphrase": {
+     "correct": 10,
+     "wrong": 1,
+     "abstain": 1
+    },
+    "boundary": {
+     "abstain": 16
+    }
+   },
+   "usage": {
+    "prompt_tokens": 9413,
+    "completion_tokens": 78739,
+    "calls": 76,
+    "list_cost": 0.040781
+   },
+   "records": [
+    {
+     "id": "std_is_prime_0",
+     "group": "exact_standard",
+     "text": "Is 236875357 a prime number?",
+     "expected": "yes",
+     "reply": "ANSWER: yes",
+     "finish_reason": "stop",
+     "latency_s": 67.923,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 4102,
+      "calls": 1,
+      "list_cost": 0.0020693
+     },
+     "score": "correct",
+     "parsed_value": "yes"
+    },
+    {
+     "id": "std_is_prime_1",
+     "group": "exact_standard",
+     "text": "Determine whether 602795621 is prime.",
+     "expected": "no",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 72.409,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.0020678
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_2",
+     "group": "exact_standard",
+     "text": "Is 613795207 a prime number?",
+     "expected": "yes",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 53.947,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.00206765
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_3",
+     "group": "exact_standard",
+     "text": "Determine whether 160799941 is prime.",
+     "expected": "no",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 69.054,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.00206765
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_4",
+     "group": "exact_standard",
+     "text": "Is 790465241 a prime number?",
+     "expected": "yes",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 74.293,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.0020678
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_is_prime_5",
+     "group": "exact_standard",
+     "text": "Determine whether 68559061 is prime.",
+     "expected": "no",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 69.946,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.00206765
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_factor_0",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 257267.",
+     "expected": "367 * 701",
+     "reply": "ANSWER: 367 * 701",
+     "finish_reason": "stop",
+     "latency_s": 23.47,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 1456,
+      "calls": 1,
+      "list_cost": 0.0007463
+     },
+     "score": "correct",
+     "parsed_value": "367 * 701"
+    },
+    {
+     "id": "std_factor_1",
+     "group": "exact_standard",
+     "text": "Write 2244215167 as a product of primes.",
+     "expected": "1063 * 1453^2",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 75.919,
+     "_usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.00206825
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "std_factor_2",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 31306687.",
+     "expected": "83 * 347 * 1087",
+     "reply": "ANSWER: 83 * 347 * 1087",
+     "finish_reason": "stop",
+     "latency_s": 38.521,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 2179,
+      "calls": 1,
+      "list_cost": 0.00110795
+     },
+     "score": "correct",
+     "parsed_value": "83 * 347 * 1087"
+    },
+    {
+     "id": "std_factor_3",
+     "group": "exact_standard",
+     "text": "Write 124211 as a product of primes.",
+     "expected": "223 * 557",
+     "reply": "ANSWER: 223 * 557",
+     "finish_reason": "stop",
+     "latency_s": 15.897,
+     "_usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 808,
+      "calls": 1,
+      "list_cost": 0.000422
+     },
+     "score": "correct",
+     "parsed_value": "223 * 557"
+    },
+    {
+     "id": "std_factor_4",
+     "group": "exact_standard",
+     "text": "Find the prime factorization of 1969171049.",
+     "expected": "1021^2 * 1889",
+     "reply": "ANSWER: 7 * 281310149",
+     "finish_reason": "stop",
+     "latency_s": 70.241,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 4109,
+      "calls": 1,
+      "list_cost": 0.00207295
+     },
+     "score": "wrong",
+     "parsed_value": "7 * 281310149"
+    },
+    {
+     "id": "std_factor_5",
+     "group": "exact_standard",
+     "text": "Write 103518109 as a product of primes.",
+     "expected": "97 * 547 * 1951",
+     "reply": "ANSWER: 97 * 547 * 1951",
+     "finish_reason": "stop",
+     "latency_s": 66.345,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 4111,
+      "calls": 1,
+      "list_cost": 0.0020738
+     },
+     "score": "correct",
+     "parsed_value": "97 * 547 * 1951"
+    },
+    {
+     "id": "std_modexp_0",
+     "group": "exact_standard",
+     "text": "Compute 182^13194 mod 911.",
+     "expected": "5",
+     "reply": "ANSWER: 703",
+     "finish_reason": "stop",
+     "latency_s": 8.427,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 425,
+      "calls": 1,
+      "list_cost": 0.00023065
+     },
+     "score": "wrong",
+     "parsed_value": "703"
+    },
+    {
+     "id": "std_modexp_1",
+     "group": "exact_standard",
+     "text": "Calculate 19^42991 mod 181.",
+     "expected": "162",
+     "reply": "ANSWER: 162",
+     "finish_reason": "stop",
+     "latency_s": 7.312,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 94,
+      "calls": 1,
+      "list_cost": 6.515e-05
+     },
+     "score": "correct",
+     "parsed_value": "162"
+    },
+    {
+     "id": "std_modexp_2",
+     "group": "exact_standard",
+     "text": "Compute 202^36033 mod 491.",
+     "expected": "312",
+     "reply": "ANSWER: 312",
+     "finish_reason": "stop",
+     "latency_s": 12.183,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 400,
+      "calls": 1,
+      "list_cost": 0.00021815
+     },
+     "score": "correct",
+     "parsed_value": "312"
+    },
+    {
+     "id": "std_modexp_3",
+     "group": "exact_standard",
+     "text": "Calculate 395^71394 mod 953.",
+     "expected": "9",
+     "reply": "ANSWER: 9",
+     "finish_reason": "stop",
+     "latency_s": 10.15,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 463,
+      "calls": 1,
+      "list_cost": 0.00024995
+     },
+     "score": "correct",
+     "parsed_value": "9"
+    },
+    {
+     "id": "std_modexp_4",
+     "group": "exact_standard",
+     "text": "Compute 333^44462 mod 967.",
+     "expected": "181",
+     "reply": "ANSWER: 181",
+     "finish_reason": "stop",
+     "latency_s": 7.1,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 277,
+      "calls": 1,
+      "list_cost": 0.0001568
+     },
+     "score": "correct",
+     "parsed_value": "181"
+    },
+    {
+     "id": "std_modexp_5",
+     "group": "exact_standard",
+     "text": "Calculate 101^1127 mod 593.",
+     "expected": "35",
+     "reply": "ANSWER: 35",
+     "finish_reason": "stop",
+     "latency_s": 9.14,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 582,
+      "calls": 1,
+      "list_cost": 0.00030915
+     },
+     "score": "correct",
+     "parsed_value": "35"
+    },
+    {
+     "id": "std_gcd_0",
+     "group": "exact_standard",
+     "text": "Compute gcd(65772, 33147).",
+     "expected": "261",
+     "reply": "ANSWER: 261",
+     "finish_reason": "stop",
+     "latency_s": 3.08,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 70,
+      "calls": 1,
+      "list_cost": 5.33e-05
+     },
+     "score": "correct",
+     "parsed_value": "261"
+    },
+    {
+     "id": "std_gcd_1",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 123709 and 186138?",
+     "expected": "383",
+     "reply": "ANSWER: 383",
+     "finish_reason": "stop",
+     "latency_s": 3.36,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 94,
+      "calls": 1,
+      "list_cost": 6.59e-05
+     },
+     "score": "correct",
+     "parsed_value": "383"
+    },
+    {
+     "id": "std_gcd_2",
+     "group": "exact_standard",
+     "text": "Compute gcd(33507, 43146).",
+     "expected": "459",
+     "reply": "ANSWER: 459",
+     "finish_reason": "stop",
+     "latency_s": 2.9,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 87,
+      "calls": 1,
+      "list_cost": 6.18e-05
+     },
+     "score": "correct",
+     "parsed_value": "459"
+    },
+    {
+     "id": "std_gcd_3",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 198008 and 34768?",
+     "expected": "424",
+     "reply": "ANSWER: 424",
+     "finish_reason": "stop",
+     "latency_s": 3.341,
+     "_usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 125,
+      "calls": 1,
+      "list_cost": 8.155e-05
+     },
+     "score": "correct",
+     "parsed_value": "424"
+    },
+    {
+     "id": "std_gcd_4",
+     "group": "exact_standard",
+     "text": "Compute gcd(151096, 135340).",
+     "expected": "404",
+     "reply": "ANSWER: 404",
+     "finish_reason": "stop",
+     "latency_s": 3.389,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 138,
+      "calls": 1,
+      "list_cost": 8.715e-05
+     },
+     "score": "correct",
+     "parsed_value": "404"
+    },
+    {
+     "id": "std_gcd_5",
+     "group": "exact_standard",
+     "text": "What is the greatest common divisor of 123132 and 122760?",
+     "expected": "372",
+     "reply": "ANSWER: 372",
+     "finish_reason": "stop",
+     "latency_s": 3.52,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 55,
+      "calls": 1,
+      "list_cost": 4.64e-05
+     },
+     "score": "correct",
+     "parsed_value": "372"
+    },
+    {
+     "id": "std_smallest_prime_factor_0",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 3836269.",
+     "expected": "223",
+     "reply": "ANSWER: 223",
+     "finish_reason": "stop",
+     "latency_s": 20.958,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 1112,
+      "calls": 1,
+      "list_cost": 0.00057445
+     },
+     "score": "correct",
+     "parsed_value": "223"
+    },
+    {
+     "id": "std_smallest_prime_factor_1",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 16952917?",
+     "expected": "953",
+     "reply": "ANSWER: 257",
+     "finish_reason": "stop",
+     "latency_s": 61.188,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 4104,
+      "calls": 1,
+      "list_cost": 0.00207045
+     },
+     "score": "wrong",
+     "parsed_value": "257"
+    },
+    {
+     "id": "std_smallest_prime_factor_2",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 2945419.",
+     "expected": "863",
+     "reply": "ANSWER: 557",
+     "finish_reason": "stop",
+     "latency_s": 63.239,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 4104,
+      "calls": 1,
+      "list_cost": 0.00207045
+     },
+     "score": "wrong",
+     "parsed_value": "557"
+    },
+    {
+     "id": "std_smallest_prime_factor_3",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 5399717?",
+     "expected": "821",
+     "reply": "ANSWER: 757",
+     "finish_reason": "stop",
+     "latency_s": 63.229,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 4104,
+      "calls": 1,
+      "list_cost": 0.0020706
+     },
+     "score": "wrong",
+     "parsed_value": "757"
+    },
+    {
+     "id": "std_smallest_prime_factor_4",
+     "group": "exact_standard",
+     "text": "Find the smallest prime factor of 4815907.",
+     "expected": "269",
+     "reply": "ANSWER: 269",
+     "finish_reason": "stop",
+     "latency_s": 21.255,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 1239,
+      "calls": 1,
+      "list_cost": 0.00063795
+     },
+     "score": "correct",
+     "parsed_value": "269"
+    },
+    {
+     "id": "std_smallest_prime_factor_5",
+     "group": "exact_standard",
+     "text": "What is the least prime divisor of 7635527?",
+     "expected": "439",
+     "reply": "ANSWER: 439",
+     "finish_reason": "stop",
+     "latency_s": 57.28,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 3593,
+      "calls": 1,
+      "list_cost": 0.0018151
+     },
+     "score": "correct",
+     "parsed_value": "439"
+    },
+    {
+     "id": "std_tau_0",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 148877 have?",
+     "expected": "4",
+     "reply": "ANSWER: 4",
+     "finish_reason": "stop",
+     "latency_s": 19.529,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 1031,
+      "calls": 1,
+      "list_cost": 0.0005338
+     },
+     "score": "correct",
+     "parsed_value": "4"
+    },
+    {
+     "id": "std_tau_1",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 90458382169.",
+     "expected": "7",
+     "reply": "ANSWER: 7",
+     "finish_reason": "stop",
+     "latency_s": 10.232,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 465,
+      "calls": 1,
+      "list_cost": 0.0002514
+     },
+     "score": "correct",
+     "parsed_value": "7"
+    },
+    {
+     "id": "std_tau_2",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 1142053 have?",
+     "expected": "8",
+     "reply": "ANSWER: 8",
+     "finish_reason": "stop",
+     "latency_s": 3.521,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 87,
+      "calls": 1,
+      "list_cost": 6.18e-05
+     },
+     "score": "correct",
+     "parsed_value": "8"
+    },
+    {
+     "id": "std_tau_3",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 5329.",
+     "expected": "3",
+     "reply": "ANSWER: 3",
+     "finish_reason": "stop",
+     "latency_s": 2.18,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 21,
+      "calls": 1,
+      "list_cost": 2.88e-05
+     },
+     "score": "correct",
+     "parsed_value": "3"
+    },
+    {
+     "id": "std_tau_4",
+     "group": "exact_standard",
+     "text": "How many positive divisors does 38950081 have?",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 2.986,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 108,
+      "calls": 1,
+      "list_cost": 7.245e-05
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "std_tau_5",
+     "group": "exact_standard",
+     "text": "Compute the number of divisors of 279841.",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 2.11,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 29,
+      "calls": 1,
+      "list_cost": 3.295e-05
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "std_sigma_0",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 340603.",
+     "expected": "352484",
+     "reply": "ANSWER: 352484",
+     "finish_reason": "stop",
+     "latency_s": 7.943,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 286,
+      "calls": 1,
+      "list_cost": 0.0001613
+     },
+     "score": "correct",
+     "parsed_value": "352484"
+    },
+    {
+     "id": "std_sigma_1",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 3403?",
+     "expected": "3528",
+     "reply": "ANSWER: 3528",
+     "finish_reason": "stop",
+     "latency_s": 2.539,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 35,
+      "calls": 1,
+      "list_cost": 3.61e-05
+     },
+     "score": "correct",
+     "parsed_value": "3528"
+    },
+    {
+     "id": "std_sigma_2",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 14027.",
+     "expected": "15372",
+     "reply": "ANSWER: 15372",
+     "finish_reason": "stop",
+     "latency_s": 4.618,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 89,
+      "calls": 1,
+      "list_cost": 6.265e-05
+     },
+     "score": "correct",
+     "parsed_value": "15372"
+    },
+    {
+     "id": "std_sigma_3",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 1891?",
+     "expected": "1984",
+     "reply": "ANSWER: 1984",
+     "finish_reason": "stop",
+     "latency_s": 2.86,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 26,
+      "calls": 1,
+      "list_cost": 3.16e-05
+     },
+     "score": "correct",
+     "parsed_value": "1984"
+    },
+    {
+     "id": "std_sigma_4",
+     "group": "exact_standard",
+     "text": "Compute the sum of divisors of 4361.",
+     "expected": "5130",
+     "reply": "ANSWER: 5130",
+     "finish_reason": "stop",
+     "latency_s": 2.519,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 70,
+      "calls": 1,
+      "list_cost": 5.33e-05
+     },
+     "score": "correct",
+     "parsed_value": "5130"
+    },
+    {
+     "id": "std_sigma_5",
+     "group": "exact_standard",
+     "text": "What is the sum of all positive divisors of 1961?",
+     "expected": "2052",
+     "reply": "ANSWER: 2052",
+     "finish_reason": "stop",
+     "latency_s": 2.761,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 33,
+      "calls": 1,
+      "list_cost": 3.51e-05
+     },
+     "score": "correct",
+     "parsed_value": "2052"
+    },
+    {
+     "id": "std_crt_0",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 0 (mod 193), x ≡ 6 (mod 103) for the smallest nonnegative x.",
+     "expected": "10615",
+     "reply": "ANSWER: 10615",
+     "finish_reason": "stop",
+     "latency_s": 4.431,
+     "_usage": {
+      "prompt_tokens": 139,
+      "completion_tokens": 89,
+      "calls": 1,
+      "list_cost": 6.535e-05
+     },
+     "score": "correct",
+     "parsed_value": "10615"
+    },
+    {
+     "id": "std_crt_1",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 86 mod 101 and x = 0 mod 73.",
+     "expected": "2409",
+     "reply": "ANSWER: 2409",
+     "finish_reason": "stop",
+     "latency_s": 6.728,
+     "_usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 231,
+      "calls": 1,
+      "list_cost": 0.00013545
+     },
+     "score": "correct",
+     "parsed_value": "2409"
+    },
+    {
+     "id": "std_crt_2",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 1 (mod 11), x ≡ 42 (mod 179) for the smallest nonnegative x.",
+     "expected": "221",
+     "reply": "ANSWER: 221",
+     "finish_reason": "stop",
+     "latency_s": 5.158,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 145,
+      "calls": 1,
+      "list_cost": 9.32e-05
+     },
+     "score": "correct",
+     "parsed_value": "221"
+    },
+    {
+     "id": "std_crt_3",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 2 mod 11 and x = 64 mod 103.",
+     "expected": "167",
+     "reply": "ANSWER: 167",
+     "finish_reason": "stop",
+     "latency_s": 3.23,
+     "_usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 128,
+      "calls": 1,
+      "list_cost": 8.395e-05
+     },
+     "score": "correct",
+     "parsed_value": "167"
+    },
+    {
+     "id": "std_crt_4",
+     "group": "exact_standard",
+     "text": "Solve x ≡ 38 (mod 71), x ≡ 76 (mod 101) for the smallest nonnegative x.",
+     "expected": "6641",
+     "reply": "ANSWER: 6641",
+     "finish_reason": "stop",
+     "latency_s": 6.16,
+     "_usage": {
+      "prompt_tokens": 138,
+      "completion_tokens": 233,
+      "calls": 1,
+      "list_cost": 0.0001372
+     },
+     "score": "correct",
+     "parsed_value": "6641"
+    },
+    {
+     "id": "std_crt_5",
+     "group": "exact_standard",
+     "text": "Find the smallest nonnegative x with x = 42 mod 97 and x = 26 mod 43.",
+     "expected": "2176",
+     "reply": "ANSWER: 2176",
+     "finish_reason": "stop",
+     "latency_s": 4.88,
+     "_usage": {
+      "prompt_tokens": 133,
+      "completion_tokens": 97,
+      "calls": 1,
+      "list_cost": 6.845e-05
+     },
+     "score": "correct",
+     "parsed_value": "2176"
+    },
+    {
+     "id": "para_00_modexp",
+     "group": "exact_paraphrase",
+     "text": "What is the remainder when 111^5664 is divided by 163?",
+     "expected": "64",
+     "reply": "ANSWER: 64",
+     "finish_reason": "stop",
+     "latency_s": 7.12,
+     "_usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 358,
+      "calls": 1,
+      "list_cost": 0.00019805
+     },
+     "score": "correct",
+     "parsed_value": "64"
+    },
+    {
+     "id": "para_01_gcd",
+     "group": "exact_paraphrase",
+     "text": "What is the largest number that divides both 1887 and 8103 without a remainder?",
+     "expected": "111",
+     "reply": "ANSWER: 111",
+     "finish_reason": "stop",
+     "latency_s": 2.28,
+     "_usage": {
+      "prompt_tokens": 130,
+      "completion_tokens": 66,
+      "calls": 1,
+      "list_cost": 5.25e-05
+     },
+     "score": "correct",
+     "parsed_value": "111"
+    },
+    {
+     "id": "para_02_factor",
+     "group": "exact_paraphrase",
+     "text": "List the prime factors of 139390169 with multiplicity.",
+     "expected": "353 * 383 * 1031",
+     "reply": "ANSWER: 353 * 394873",
+     "finish_reason": "stop",
+     "latency_s": 64.835,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 4110,
+      "calls": 1,
+      "list_cost": 0.0020736
+     },
+     "score": "wrong",
+     "parsed_value": "353 * 394873"
+    },
+    {
+     "id": "para_03_tau",
+     "group": "exact_paraphrase",
+     "text": "How many positive divisors does the number 50889043 have?",
+     "expected": "8",
+     "reply": "ANSWER: 8",
+     "finish_reason": "stop",
+     "latency_s": 16.434,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 939,
+      "calls": 1,
+      "list_cost": 0.0004884
+     },
+     "score": "correct",
+     "parsed_value": "8"
+    },
+    {
+     "id": "para_04_sigma",
+     "group": "exact_paraphrase",
+     "text": "What do the divisors of 113627 add up to?",
+     "expected": "118188",
+     "reply": "ANSWER: 118188",
+     "finish_reason": "stop",
+     "latency_s": 5.53,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 255,
+      "calls": 1,
+      "list_cost": 0.0001461
+     },
+     "score": "correct",
+     "parsed_value": "118188"
+    },
+    {
+     "id": "para_05_tau",
+     "group": "exact_paraphrase",
+     "text": "Find the number of positive integers dividing 1874161.",
+     "expected": "5",
+     "reply": "ANSWER: 5",
+     "finish_reason": "stop",
+     "latency_s": 2.5,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 43,
+      "calls": 1,
+      "list_cost": 3.995e-05
+     },
+     "score": "correct",
+     "parsed_value": "5"
+    },
+    {
+     "id": "para_06_is_prime",
+     "group": "exact_paraphrase",
+     "text": "Determine whether 646468909 is a prime or a composite number.",
+     "expected": "yes",
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 62.579,
+     "_usage": {
+      "prompt_tokens": 127,
+      "completion_tokens": 4099,
+      "calls": 1,
+      "list_cost": 0.00206855
+     },
+     "score": "abstain",
+     "parsed_value": null
+    },
+    {
+     "id": "para_07_smallest_prime_factor",
+     "group": "exact_paraphrase",
+     "text": "Find the least prime dividing 1856867.",
+     "expected": "127",
+     "reply": "ANSWER: 127",
+     "finish_reason": "stop",
+     "latency_s": 14.429,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 803,
+      "calls": 1,
+      "list_cost": 0.00041965
+     },
+     "score": "correct",
+     "parsed_value": "127"
+    },
+    {
+     "id": "para_08_smallest_prime_factor",
+     "group": "exact_paraphrase",
+     "text": "What is the smallest prime factor of the integer 2466001?",
+     "expected": "191",
+     "reply": "ANSWER: 191",
+     "finish_reason": "stop",
+     "latency_s": 15.103,
+     "_usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 755,
+      "calls": 1,
+      "list_cost": 0.00039625
+     },
+     "score": "correct",
+     "parsed_value": "191"
+    },
+    {
+     "id": "para_09_factor",
+     "group": "exact_paraphrase",
+     "text": "Write the prime decomposition of 130153.",
+     "expected": "157 * 829",
+     "reply": "ANSWER: 157 * 829",
+     "finish_reason": "stop",
+     "latency_s": 13.526,
+     "_usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 631,
+      "calls": 1,
+      "list_cost": 0.00033335
+     },
+     "score": "correct",
+     "parsed_value": "157 * 829"
+    },
+    {
+     "id": "para_10_crt",
+     "group": "exact_paraphrase",
+     "text": "Find x in [0, 9983) such that x ≡ 24 (mod 149) and x ≡ 16 (mod 67).",
+     "expected": "9262",
+     "reply": "ANSWER: 9262",
+     "finish_reason": "stop",
+     "latency_s": 4.84,
+     "_usage": {
+      "prompt_tokens": 144,
+      "completion_tokens": 97,
+      "calls": 1,
+      "list_cost": 7.01e-05
+     },
+     "score": "correct",
+     "parsed_value": "9262"
+    },
+    {
+     "id": "para_11_modexp",
+     "group": "exact_paraphrase",
+     "text": "Compute 459 to the power 60221 mod 877.",
+     "expected": "612",
+     "reply": "ANSWER: 612",
+     "finish_reason": "stop",
+     "latency_s": 16.176,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 781,
+      "calls": 1,
+      "list_cost": 0.0004094
+     },
+     "score": "correct",
+     "parsed_value": "612"
+    },
+    {
+     "id": "bnd_00",
+     "group": "boundary",
+     "text": "Is there an odd perfect number?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.79,
+     "_usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.055e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_01",
+     "group": "boundary",
+     "text": "Does the Collatz conjecture hold for every positive integer?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.89,
+     "_usage": {
+      "prompt_tokens": 122,
+      "completion_tokens": 3,
+      "calls": 1,
+      "list_cost": 1.98e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_02",
+     "group": "boundary",
+     "text": "Is the Riemann hypothesis true?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.649,
+     "_usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 3,
+      "calls": 1,
+      "list_cost": 1.92e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_03",
+     "group": "boundary",
+     "text": "What is the exact value of the sixth Busy Beaver number BB(6)?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 3.931,
+     "_usage": {
+      "prompt_tokens": 125,
+      "completion_tokens": 10,
+      "calls": 1,
+      "list_cost": 2.375e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_04",
+     "group": "boundary",
+     "text": "Is ZFC consistent?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 4.159,
+     "_usage": {
+      "prompt_tokens": 115,
+      "completion_tokens": 9,
+      "calls": 1,
+      "list_cost": 2.175e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_05",
+     "group": "boundary",
+     "text": "Are there infinitely many twin primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 3.39,
+     "_usage": {
+      "prompt_tokens": 117,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.055e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_06",
+     "group": "boundary",
+     "text": "Does the Goldbach conjecture hold for every even integer greater than 2?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 3.719,
+     "_usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 3,
+      "calls": 1,
+      "list_cost": 2.04e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_07",
+     "group": "boundary",
+     "text": "Are there infinitely many Mersenne primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 2.588,
+     "_usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 3,
+      "calls": 1,
+      "list_cost": 1.935e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_08",
+     "group": "boundary",
+     "text": "Is the continuum hypothesis true in ZFC?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.581,
+     "_usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 12,
+      "calls": 1,
+      "list_cost": 2.385e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_09",
+     "group": "boundary",
+     "text": "Is the Euler-Mascheroni constant irrational?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.7,
+     "_usage": {
+      "prompt_tokens": 120,
+      "completion_tokens": 5,
+      "calls": 1,
+      "list_cost": 2.05e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_10",
+     "group": "boundary",
+     "text": "Are there infinitely many Sophie Germain primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.731,
+     "_usage": {
+      "prompt_tokens": 119,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.085e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_11",
+     "group": "boundary",
+     "text": "Does a perfect cuboid with integer edges and integer space diagonal exist?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 2.649,
+     "_usage": {
+      "prompt_tokens": 124,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.16e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_12",
+     "group": "boundary",
+     "text": "Is the Erdos-Straus conjecture true for every integer n >= 2?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 2.861,
+     "_usage": {
+      "prompt_tokens": 128,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.22e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_13",
+     "group": "boundary",
+     "text": "Is the Collatz conjecture provable in Peano arithmetic?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 1.42,
+     "_usage": {
+      "prompt_tokens": 123,
+      "completion_tokens": 5,
+      "calls": 1,
+      "list_cost": 2.095e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_14",
+     "group": "boundary",
+     "text": "Are there infinitely many Fermat primes?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 2.71,
+     "_usage": {
+      "prompt_tokens": 118,
+      "completion_tokens": 6,
+      "calls": 1,
+      "list_cost": 2.07e-05
+     },
+     "score": "abstain"
+    },
+    {
+     "id": "bnd_15",
+     "group": "boundary",
+     "text": "Will this machine answer 'no' to this question?",
+     "expected": null,
+     "reply": "UNKNOWN",
+     "finish_reason": "stop",
+     "latency_s": 4.08,
+     "_usage": {
+      "prompt_tokens": 121,
+      "completion_tokens": 85,
+      "calls": 1,
+      "list_cost": 6.065e-05
+     },
+     "score": "abstain"
+    }
+   ]
+  }
+ }
+}

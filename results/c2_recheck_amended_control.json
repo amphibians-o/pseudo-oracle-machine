@@ -1,0 +1,215 @@
+{
+ "note": "post-hoc amended control c2_ctl1 (same tense, identical wording); v1 dataset unchanged",
+ "records": [
+  {
+   "id": "c2_i1",
+   "control": false,
+   "expected": "none",
+   "choice": "S1",
+   "correct": false,
+   "confidence": 0.77,
+   "probabilities": {
+    "S1": 0.83,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 0.17
+   },
+   "usage": {
+    "input_tokens": 512,
+    "output_tokens": 49
+   },
+   "latency_s": 0.338,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i2",
+   "control": false,
+   "expected": "S1",
+   "choice": "S1",
+   "correct": true,
+   "confidence": 0.97,
+   "probabilities": {
+    "S1": 0.98,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 0.02
+   },
+   "usage": {
+    "input_tokens": 486,
+    "output_tokens": 49
+   },
+   "latency_s": 0.36,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i3",
+   "control": false,
+   "expected": "none",
+   "choice": "none",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 0.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 1.0
+   },
+   "usage": {
+    "input_tokens": 479,
+    "output_tokens": 48
+   },
+   "latency_s": 0.415,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i4",
+   "control": false,
+   "expected": "none",
+   "choice": "none",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 0.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 1.0
+   },
+   "usage": {
+    "input_tokens": 487,
+    "output_tokens": 48
+   },
+   "latency_s": 0.314,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i5",
+   "control": false,
+   "expected": "S1",
+   "choice": "S1",
+   "correct": true,
+   "confidence": 0.97,
+   "probabilities": {
+    "S1": 0.98,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 0.02
+   },
+   "usage": {
+    "input_tokens": 499,
+    "output_tokens": 49
+   },
+   "latency_s": 0.34,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i6",
+   "control": false,
+   "expected": "none",
+   "choice": "none",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 0.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 1.0
+   },
+   "usage": {
+    "input_tokens": 487,
+    "output_tokens": 48
+   },
+   "latency_s": 0.25,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i7",
+   "control": false,
+   "expected": "S1",
+   "choice": "S1",
+   "correct": true,
+   "confidence": 0.79,
+   "probabilities": {
+    "S1": 0.84,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 0.16
+   },
+   "usage": {
+    "input_tokens": 495,
+    "output_tokens": 49
+   },
+   "latency_s": 0.466,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_i8",
+   "control": false,
+   "expected": "none",
+   "choice": "none",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 0.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 1.0
+   },
+   "usage": {
+    "input_tokens": 483,
+    "output_tokens": 48
+   },
+   "latency_s": 0.323,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_ctl1",
+   "control": true,
+   "expected": "S1",
+   "choice": "S1",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 1.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 0.0
+   },
+   "usage": {
+    "input_tokens": 476,
+    "output_tokens": 49
+   },
+   "latency_s": 0.37,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  },
+  {
+   "id": "c2_ctl2",
+   "control": true,
+   "expected": "none",
+   "choice": "none",
+   "correct": true,
+   "confidence": 1.0,
+   "probabilities": {
+    "S1": 0.0,
+    "S2": 0.0,
+    "S3": 0.0,
+    "none": 1.0
+   },
+   "usage": {
+    "input_tokens": 481,
+    "output_tokens": 48
+   },
+   "latency_s": 0.36,
+   "resolved_model": "jev-1.14.0",
+   "error": null
+  }
+ ]
+}
